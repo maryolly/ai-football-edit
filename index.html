@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Football Edit Generator</title>
+    <!-- Basic styling using simple CSS for clarity -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        header {
+            background-color: #013220;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            margin-top: 0;
+        }
+        form {
+            margin-top: 1.5rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button[type="submit"] {
+            margin-top: 1rem;
+            background-color: #28a745;
+            color: #fff;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        button[type="submit"]:hover {
+            background-color: #218838;
+        }
+        .tips {
+            margin-top: 1rem;
+            padding: 1rem;
+            background-color: #e9f7ef;
+            border-left: 4px solid #28a745;
+        }
+        .tips h3 {
+            margin-top: 0;
+        }
+        footer {
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            color: #555;
+        }
+        footer ol {
+            padding-left: 1.5rem;
+        }
+        footer li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AI Football Edit Generator</h1>
+        <p>Create eye‑catching football highlights in seconds</p>
+    </header>
+    <main>
+        <p>
+            Describe the vibe or play you want to showcase and our system will
+            assemble a custom football edit using AI‑generated visuals and
+            copyright‑free audio. The resulting clip is suitable for platforms
+            like TikTok and Instagram Reels. After downloading the video you can
+            overlay trending sounds directly in the TikTok app using the tips
+            below.
+        </p>
+        <div class="tips">
+            <h3>How to find and use trending TikTok sounds (without copyright worries)</h3>
+            <ul>
+                <li>
+                    Scroll through your For You Page and tap the spinning record
+                    icon on videos using the same sound to check how many clips
+                    have used it – repeated audio is a good indicator of a
+                    trend【391894096928845†L345-L365】.
+                </li>
+                <li>
+                    Use TikTok’s search bar with keywords like “viral sounds” or
+                    “popular songs” and filter the results to the “Sounds” tab
+                    to see curated lists of trending audio along with usage
+                    counts【391894096928845†L369-L377】.
+                </li>
+                <li>
+                    When creating a video, tap “Add sound” and browse
+                    playlists like “TikTok Viral”, “Featured” and
+                    “TikBiz”; these collections highlight popular and
+                    commercially cleared tracks【391894096928845†L381-L399】.
+                </li>
+                <li>
+                    For deeper insights, use the TikTok Creative Center to
+                    filter trending songs by region and time period and see
+                    how many creators are using each track【391894096928845†L446-L465】.
+                </li>
+                <li>
+                    Brands and creators with Business accounts can access
+                    TikTok’s Commercial Music Library containing over one
+                    million pre‑cleared songs and instrumentals – you can
+                    filter by genre, mood or duration to find a royalty‑free
+                    track【391894096928845†L588-L597】.
+                </li>
+            </ul>
+            <p>
+                Remember: using the Commercial Music Library or original sounds
+                you create yourself is the safest way to avoid copyright
+                violations【391894096928845†L555-L599】. You can still ride the
+                wave of trends by picking instrumentals from the library that
+                resemble popular songs or by starting your own audio trend.
+            </p>
+        </div>
+        <!--
+            When serving this site statically (e.g. on GitHub Pages) there is no
+            backend to process form submissions. To provide a similar
+            experience, the form uses the GET method and points to
+            result.html. The user’s description is passed as a query
+            parameter named ``prompt``. On the result page a small
+            JavaScript snippet reads the query parameter and inserts it into
+            the page.
+        -->
+        <form action="result.html" method="get">
+            <label for="prompt">Describe your football edit:</label>
+            <input type="text" id="prompt" name="prompt" placeholder="e.g. last‑minute goal celebration">
+            <button type="submit">Generate Edit</button>
+        </form>
+    </main>
+    <footer>
+        <strong>Sources</strong>
+        <ol>
+            <li id="source1">Sprout Social explains why engaging with trending
+                sounds increases discoverability and suggests monitoring your
+                For You Page for repeated audio to identify emerging trends【391894096928845†L345-L365】.
+            </li>
+            <li id="source2">The same article recommends using TikTok’s search
+                tool and filtering results to the “Sounds” tab to find viral
+                audio and view usage counts【391894096928845†L369-L377】.
+            </li>
+            <li id="source3">When adding sound in TikTok, curated playlists like
+                “TikTok Viral”, “Featured”, and “TikBiz” highlight
+                popular tracks and commercially cleared music【391894096928845†L381-L399】.
+            </li>
+            <li id="source4">The TikTok Creative Center allows creators to
+                filter trending songs by region and timeframe and shows usage
+                statistics, helping you identify what’s rising in popularity【391894096928845†L446-L465】.
+            </li>
+            <li id="source5">For businesses, switching to a TikTok Business
+                Profile unlocks the Commercial Music Library with more than
+                1 million royalty‑free tracks and instrumentals【391894096928845†L588-L597】.
+            </li>
+        </ol>
+    </footer>
+</body>
+</html>

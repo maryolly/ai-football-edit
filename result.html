@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your AI Football Edit</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        header {
+            background-color: #013220;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        .video-container {
+            text-align: center;
+        }
+        .video-container img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        .audio-player {
+            margin-top: 1rem;
+            text-align: center;
+        }
+        .download-links {
+            margin-top: 1rem;
+            text-align: center;
+        }
+        .download-links a {
+            display: inline-block;
+            margin: 0.5rem;
+            padding: 0.5rem 1rem;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .download-links a:hover {
+            background-color: #0056b3;
+        }
+        .tips {
+            margin-top: 2rem;
+            padding: 1rem;
+            background-color: #e9f7ef;
+            border-left: 4px solid #28a745;
+        }
+        footer {
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            color: #555;
+        }
+        footer ol {
+            padding-left: 1.5rem;
+        }
+        footer li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Your AI Football Edit</h1>
+    </header>
+    <main>
+        <h2>Description</h2>
+        <!--
+            The prompt value is filled in via JavaScript using the URL
+            query string. The ``id`` attribute on the span allows the script
+            to locate and update this element at runtime.
+        -->
+        <p><strong>Prompt:</strong> <span id="promptDisplay"></span></p>
+        <div class="video-container">
+            <!-- In the static version of this site we refer directly to files
+                 in the ``static`` folder. -->
+            <img src="static/ai_football_edit.gif" alt="Generated football edit">
+        </div>
+        <div class="audio-player">
+            <h3>Sample royalty‑free soundtrack</h3>
+            <audio controls>
+                <source src="static/sample_trending_sound.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+        <div class="download-links">
+            <a href="static/ai_football_edit.gif" download>Download Video</a>
+            <a href="static/sample_trending_sound.wav" download>Download Audio</a>
+            <a href="index.html">Generate Another</a>
+        </div>
+        <div class="tips">
+            <h3>Next steps to maximise reach</h3>
+            <p>
+                Your highlight clip is ready! To make it stand out on TikTok,
+                consider overlaying a trending audio track within the TikTok
+                editor. Use your For You Page to discover sounds that repeat
+                frequently, search for “viral sounds” and browse the “Sounds” tab
+                to see which tracks are gaining momentum【391894096928845†L345-L365】【391894096928845†L369-L377】.
+                If you have a Business account, the Commercial Music Library
+                provides a huge selection of pre‑cleared music that’s safe for
+                commercial use【391894096928845†L588-L597】.
+            </p>
+        </div>
+    </main>
+    <footer>
+        <strong>Sources</strong>
+        <ol>
+            <li>Scrolling the For You Page and tapping the sound icon on videos
+                helps identify emerging audio trends【391894096928845†L345-L365】.</li>
+            <li>TikTok’s search function with keywords like “viral sounds” or
+                “popular songs” lets you filter by Sounds and see usage counts
+                for each track【391894096928845†L369-L377】.</li>
+            <li>The Add Sound feature surfaces curated playlists like
+                “TikTok Viral”, “Featured” and “TikBiz” featuring popular
+                and commercially cleared audio【391894096928845†L381-L399】.</li>
+            <li>The TikTok Creative Center shows trend data, letting you filter
+                songs by region and timeframe and view usage statistics【391894096928845†L446-L465】.</li>
+            <li>Business profiles unlock the Commercial Music Library with
+                over one million royalty‑free tracks【391894096928845†L588-L597】.</li>
+        </ol>
+    </footer>
+    <script>
+        // Read the ``prompt`` query parameter and insert it into the page.
+        (function() {
+            const params = new URLSearchParams(window.location.search);
+            let prompt = params.get('prompt');
+            if (!prompt || prompt.trim() === '') {
+                prompt = 'Dynamic football highlight';
+            }
+            document.getElementById('promptDisplay').textContent = prompt;
+        })();
+    </script>
+</body>
+</html>
